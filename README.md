@@ -52,6 +52,5 @@ Containerized full-stack transcription application built with OpenAI Whisper, Fa
 - Continuous learning and technical experimentation
 
 ## Connect
-www.linkedin.com/in/cheikh-ahmed-aicha-84a432256           cheikhismail357@icloud.com
-
+cheikhismail357@icloud.com
 [LinkedIn](https://www.linkedin.com/in/cheikh-ahmed-aicha-84a432256/)
